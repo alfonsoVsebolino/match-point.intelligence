@@ -1,13 +1,13 @@
 Date,Tournament,Surface,Series,Round,Status,Player_1,Player_2,Prob_LGB_P1,Prob_LR_P1,Predicted_Winner,Is_Divergent,Div_Delta,Rank_Diff,H2H_P1_Wins,H2H_P2_Wins,Odd_1,Odd_2,BM_Implied_P1,Edge_LGB_P1,Overround,Power_K,Kelly_P1_Pct,Kelly_P2_Pct,Edge_Signal,Snapshot_Locked,Source
 2026-12-09,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Pierluigi Basile,Kouame M.,0.382409,0.374529,Kouame M.,False,0.00788,306.0,0,0,,,,,,,,,,True,espn_atp
 2026-12-09,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Jan Kumstat,Sakamoto R.,0.457215,0.32008,Sakamoto R.,False,0.137135,376.0,0,0,,,,,,,,,,True,espn_atp
-2026-12-09,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LiveInPlay,Blanch D.,Cina F.,0.231651,0.083016,Cina F.,False,0.148635,487.0,0,0,,,,,,,,,,True,espn_atp
-2026-12-09,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,PreMatchFeaturesLocked,Schwaerzler J.J.,Landaluce M.,0.31781,0.229515,Landaluce M.,False,0.088295,118.0,0,0,,,,,,,,,,True,espn_atp
-2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Cina F.,Landaluce M.,0.279828,0.297669,Landaluce M.,False,0.017841,68.0,0,0,,,,,,,,,,False,espn_atp
-2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Blanch D.,Landaluce M.,0.154015,0.036952,Landaluce M.,False,0.117063,555.0,0,0,,,,,,,,,,False,espn_atp
-2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Schwaerzler J.J.,Cina F.,0.39708,0.412745,Cina F.,False,0.015664,50.0,0,0,,,,,,,,,,False,espn_atp
-2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Schwaerzler J.J.,Blanch D.,0.767856,0.88589,Schwaerzler J.J.,False,0.118034,-437.0,0,0,,,,,,,,,,False,espn_atp
-2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Sakamoto R.,Kouame M.,0.578258,0.559854,Sakamoto R.,False,0.018404,-70.0,0,0,,,,,,,,,,False,espn_atp
-2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Jan Kumstat,Kouame M.,0.382409,0.374588,Kouame M.,False,0.007822,306.0,0,0,,,,,,,,,,False,espn_atp
-2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Pierluigi Basile,Sakamoto R.,0.457215,0.320134,Sakamoto R.,False,0.137081,376.0,0,0,,,,,,,,,,False,espn_atp
-2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Pierluigi Basile,Jan Kumstat,0.5,0.5,Pierluigi Basile,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2026-12-09,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Blanch D.,Cina F.,0.231651,0.083016,Cina F.,False,0.148635,487.0,0,0,,,,,,,,,,True,espn_atp
+2026-12-09,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Schwaerzler J.J.,Landaluce M.,0.31781,0.229515,Landaluce M.,False,0.088295,118.0,0,0,,,,,,,,,,True,espn_atp
+2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Pierluigi Basile,Sakamoto R.,0.457215,0.320134,Sakamoto R.,False,0.137081,376.0,0,0,,,,,,,,,,True,espn_atp
+2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Jan Kumstat,Kouame M.,0.382409,0.374588,Kouame M.,False,0.007822,306.0,0,0,,,,,,,,,,True,espn_atp
+2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Schwaerzler J.J.,Cina F.,0.39708,0.412745,Cina F.,False,0.015664,50.0,0,0,,,,,,,,,,True,espn_atp
+2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Blanch D.,Landaluce M.,0.154015,0.036952,Landaluce M.,False,0.117063,555.0,0,0,,,,,,,,,,True,espn_atp
+2026-12-11,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Pierluigi Basile,Jan Kumstat,0.5,0.5,Pierluigi Basile,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2026-12-11,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Sakamoto R.,Kouame M.,0.578258,0.559854,Sakamoto R.,False,0.018404,-70.0,0,0,,,,,,,,,,False,espn_atp
+2026-12-11,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Cina F.,Landaluce M.,0.279828,0.297669,Landaluce M.,False,0.017841,68.0,0,0,,,,,,,,,,False,espn_atp
+2026-12-11,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Schwaerzler J.J.,Blanch D.,0.767856,0.88589,Schwaerzler J.J.,False,0.118034,-437.0,0,0,,,,,,,,,,False,espn_atp
