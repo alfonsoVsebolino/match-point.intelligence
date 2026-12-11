@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T22:10:01.430438+00:00",
-  "target_date": "2026-12-10",
+  "generated_at": "2026-12-11T23:01:16.470618+00:00",
+  "target_date": "2026-12-11",
   "source": "espn_atp",
-  "fixture_count": 12,
+  "fixture_count": 14,
   "sync_state": {
     "status": "synced",
     "dataset_handle": "dissfya/atp-tennis-2000-2023daily-pull",
@@ -453,13 +453,13 @@
     {
       "fixture_id": "187761",
       "Date": "2026-12-11",
-      "Scheduled_Time": "2026-12-11T13:00Z",
+      "Scheduled_Time": "2026-12-11T13:10Z",
       "Tournament": "Next Gen ATP Finals",
       "Surface": "Hard",
       "Series": "Masters Cup",
       "Round": "Group Stage",
-      "Status": "LineupsConfirmed",
-      "Status_Detail": "Scheduled",
+      "Status": "Completed",
+      "Status_Detail": "Final",
       "Source": "espn_atp",
       "Player_1_Raw": "Pierluigi Basile",
       "Player_2_Raw": "Jan Kumstat",
@@ -501,19 +501,19 @@
         "h2h_p1_wins": 0,
         "h2h_p2_wins": 0
       },
-      "snapshot_locked": false,
-      "predicted_at": "2026-12-10T22:10:01.430438+00:00"
+      "snapshot_locked": true,
+      "predicted_at": "2026-12-11T23:01:16.470618+00:00"
     },
     {
       "fixture_id": "187756",
       "Date": "2026-12-11",
-      "Scheduled_Time": "2026-12-11T14:30Z",
+      "Scheduled_Time": "2026-12-11T14:15Z",
       "Tournament": "Next Gen ATP Finals",
       "Surface": "Hard",
       "Series": "Masters Cup",
       "Round": "Group Stage",
-      "Status": "LineupsConfirmed",
-      "Status_Detail": "Scheduled",
+      "Status": "Completed",
+      "Status_Detail": "Final",
       "Source": "espn_atp",
       "Player_1_Raw": "Rei Sakamoto",
       "Player_2_Raw": "Moise Kouame",
@@ -555,8 +555,8 @@
         "h2h_p1_wins": 0,
         "h2h_p2_wins": 0
       },
-      "snapshot_locked": false,
-      "predicted_at": "2026-12-10T22:10:01.430438+00:00"
+      "snapshot_locked": true,
+      "predicted_at": "2026-12-11T23:01:16.470618+00:00"
     },
     {
       "fixture_id": "187750",
@@ -566,8 +566,8 @@
       "Surface": "Hard",
       "Series": "Masters Cup",
       "Round": "Group Stage",
-      "Status": "LineupsConfirmed",
-      "Status_Detail": "Scheduled",
+      "Status": "Completed",
+      "Status_Detail": "Final",
       "Source": "espn_atp",
       "Player_1_Raw": "Federico Cina",
       "Player_2_Raw": "Martin Landaluce",
@@ -609,19 +609,19 @@
         "h2h_p1_wins": 0,
         "h2h_p2_wins": 0
       },
-      "snapshot_locked": false,
-      "predicted_at": "2026-12-10T22:10:01.430438+00:00"
+      "snapshot_locked": true,
+      "predicted_at": "2026-12-11T23:01:16.470618+00:00"
     },
     {
       "fixture_id": "187755",
       "Date": "2026-12-11",
-      "Scheduled_Time": "2026-12-11T20:00Z",
+      "Scheduled_Time": "2026-12-11T20:20Z",
       "Tournament": "Next Gen ATP Finals",
       "Surface": "Hard",
       "Series": "Masters Cup",
       "Round": "Group Stage",
-      "Status": "LineupsConfirmed",
-      "Status_Detail": "Scheduled",
+      "Status": "Completed",
+      "Status_Detail": "Final",
       "Source": "espn_atp",
       "Player_1_Raw": "Joel Josef Schwaerzler",
       "Player_2_Raw": "Darwin Blanch",
@@ -663,8 +663,116 @@
         "h2h_p1_wins": 0,
         "h2h_p2_wins": 0
       },
+      "snapshot_locked": true,
+      "predicted_at": "2026-12-11T23:01:16.470618+00:00"
+    },
+    {
+      "fixture_id": "187763",
+      "Date": "2026-12-12",
+      "Scheduled_Time": "2026-12-12T18:00Z",
+      "Tournament": "Next Gen ATP Finals",
+      "Surface": "Hard",
+      "Series": "Masters Cup",
+      "Round": "Semifinal",
+      "Status": "LineupsConfirmed",
+      "Status_Detail": "Scheduled",
+      "Source": "espn_atp",
+      "Player_1_Raw": "Rei Sakamoto",
+      "Player_2_Raw": "Martin Landaluce",
+      "Player_1": "Sakamoto R.",
+      "Player_2": "Landaluce M.",
+      "p1_resolution": {
+        "confidence": 0.95,
+        "method": "surname_initial",
+        "in_state_store": true
+      },
+      "p2_resolution": {
+        "confidence": 0.95,
+        "method": "surname_initial",
+        "in_state_store": true
+      },
+      "prob_lgb_p1": 0.352824,
+      "prob_lgb_p2": 0.647176,
+      "prob_lr_p1": 0.385984,
+      "prob_lr_p2": 0.614016,
+      "predicted_winner": "Landaluce M.",
+      "is_divergent": false,
+      "div_delta": 0.03316,
+      "sym_score": 0.0,
+      "Odd_1": null,
+      "Odd_2": null,
+      "bm_implied_p1": null,
+      "bm_implied_p2": null,
+      "overround": null,
+      "power_k": null,
+      "edge_lgb_p1": null,
+      "edge_signal": null,
+      "kelly_p1_pct": null,
+      "kelly_p2_pct": null,
+      "key_stats": {
+        "rank_diff": 57.0,
+        "surface_winrate_diff": -0.09230769230769231,
+        "form_divergence_diff": 0.24230769230769228,
+        "matches_14d_diff": 0.0,
+        "h2h_p1_wins": 0,
+        "h2h_p2_wins": 0
+      },
       "snapshot_locked": false,
-      "predicted_at": "2026-12-10T22:10:01.430438+00:00"
+      "predicted_at": "2026-12-11T23:01:16.470618+00:00"
+    },
+    {
+      "fixture_id": "187762",
+      "Date": "2026-12-12",
+      "Scheduled_Time": "2026-12-12T19:30Z",
+      "Tournament": "Next Gen ATP Finals",
+      "Surface": "Hard",
+      "Series": "Masters Cup",
+      "Round": "Semifinal",
+      "Status": "LineupsConfirmed",
+      "Status_Detail": "Scheduled",
+      "Source": "espn_atp",
+      "Player_1_Raw": "Darwin Blanch",
+      "Player_2_Raw": "Jan Kumstat",
+      "Player_1": "Blanch D.",
+      "Player_2": "Jan Kumstat",
+      "p1_resolution": {
+        "confidence": 0.95,
+        "method": "surname_initial",
+        "in_state_store": true
+      },
+      "p2_resolution": {
+        "confidence": 0.0,
+        "method": "cold_start",
+        "in_state_store": false
+      },
+      "prob_lgb_p1": 0.365059,
+      "prob_lgb_p2": 0.634941,
+      "prob_lr_p1": 0.114701,
+      "prob_lr_p2": 0.885299,
+      "predicted_winner": "Jan Kumstat",
+      "is_divergent": true,
+      "div_delta": 0.250359,
+      "sym_score": 0.0,
+      "Odd_1": null,
+      "Odd_2": null,
+      "bm_implied_p1": null,
+      "bm_implied_p2": null,
+      "overround": null,
+      "power_k": null,
+      "edge_lgb_p1": null,
+      "edge_signal": null,
+      "kelly_p1_pct": null,
+      "kelly_p2_pct": null,
+      "key_stats": {
+        "rank_diff": 122.0,
+        "surface_winrate_diff": -0.5,
+        "form_divergence_diff": 0.0,
+        "matches_14d_diff": 0.0,
+        "h2h_p1_wins": 0,
+        "h2h_p2_wins": 0
+      },
+      "snapshot_locked": false,
+      "predicted_at": "2026-12-11T23:01:16.470618+00:00"
     }
   ]
 }

@@ -7,7 +7,9 @@ Date,Tournament,Surface,Series,Round,Status,Player_1,Player_2,Prob_LGB_P1,Prob_L
 2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Jan Kumstat,Kouame M.,0.382409,0.374588,Kouame M.,False,0.007822,306.0,0,0,,,,,,,,,,True,espn_atp
 2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Schwaerzler J.J.,Cina F.,0.39708,0.412745,Cina F.,False,0.015664,50.0,0,0,,,,,,,,,,True,espn_atp
 2026-12-10,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Blanch D.,Landaluce M.,0.154015,0.036952,Landaluce M.,False,0.117063,555.0,0,0,,,,,,,,,,True,espn_atp
-2026-12-11,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Pierluigi Basile,Jan Kumstat,0.5,0.5,Pierluigi Basile,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
-2026-12-11,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Sakamoto R.,Kouame M.,0.578258,0.559854,Sakamoto R.,False,0.018404,-70.0,0,0,,,,,,,,,,False,espn_atp
-2026-12-11,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Cina F.,Landaluce M.,0.279828,0.297669,Landaluce M.,False,0.017841,68.0,0,0,,,,,,,,,,False,espn_atp
-2026-12-11,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,LineupsConfirmed,Schwaerzler J.J.,Blanch D.,0.767856,0.88589,Schwaerzler J.J.,False,0.118034,-437.0,0,0,,,,,,,,,,False,espn_atp
+2026-12-11,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Pierluigi Basile,Jan Kumstat,0.5,0.5,Pierluigi Basile,False,0.0,0.0,0,0,,,,,,,,,,True,espn_atp
+2026-12-11,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Sakamoto R.,Kouame M.,0.578258,0.559854,Sakamoto R.,False,0.018404,-70.0,0,0,,,,,,,,,,True,espn_atp
+2026-12-11,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Cina F.,Landaluce M.,0.279828,0.297669,Landaluce M.,False,0.017841,68.0,0,0,,,,,,,,,,True,espn_atp
+2026-12-11,Next Gen ATP Finals,Hard,Masters Cup,Group Stage,Completed,Schwaerzler J.J.,Blanch D.,0.767856,0.88589,Schwaerzler J.J.,False,0.118034,-437.0,0,0,,,,,,,,,,True,espn_atp
+2026-12-12,Next Gen ATP Finals,Hard,Masters Cup,Semifinal,LineupsConfirmed,Sakamoto R.,Landaluce M.,0.352824,0.385984,Landaluce M.,False,0.03316,57.0,0,0,,,,,,,,,,False,espn_atp
+2026-12-12,Next Gen ATP Finals,Hard,Masters Cup,Semifinal,LineupsConfirmed,Blanch D.,Jan Kumstat,0.365059,0.114701,Jan Kumstat,True,0.250359,122.0,0,0,,,,,,,,,,False,espn_atp
