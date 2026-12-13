@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T21:47:41.187836+00:00",
-  "target_date": "2026-12-12",
+  "generated_at": "2026-12-13T21:04:45.379505+00:00",
+  "target_date": "2026-12-13",
   "source": "espn_atp",
   "fixture_count": 15,
   "sync_state": {
@@ -777,13 +777,13 @@
     {
       "fixture_id": "187768",
       "Date": "2026-12-13",
-      "Scheduled_Time": "2026-12-13T05:00Z",
+      "Scheduled_Time": "2026-12-13T16:10Z",
       "Tournament": "Next Gen ATP Finals",
       "Surface": "Hard",
       "Series": "Masters Cup",
       "Round": "Final",
-      "Status": "LineupsConfirmed",
-      "Status_Detail": "Scheduled",
+      "Status": "Completed",
+      "Status_Detail": "Final",
       "Source": "espn_atp",
       "Player_1_Raw": "Darwin Blanch",
       "Player_2_Raw": "Martin Landaluce",
@@ -825,8 +825,8 @@
         "h2h_p1_wins": 0,
         "h2h_p2_wins": 0
       },
-      "snapshot_locked": false,
-      "predicted_at": "2026-12-12T21:47:41.187836+00:00"
+      "snapshot_locked": true,
+      "predicted_at": "2026-12-13T21:04:45.379505+00:00"
     }
   ]
 }
