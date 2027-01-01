@@ -1,13 +1,64 @@
 Date,Tournament,Surface,Series,Round,Status,Player_1,Player_2,Prob_LGB_P1,Prob_LR_P1,Predicted_Winner,Is_Divergent,Div_Delta,Rank_Diff,H2H_P1_Wins,H2H_P2_Wins,Odd_1,Odd_2,BM_Implied_P1,Edge_LGB_P1,Overround,Power_K,Kelly_P1_Pct,Kelly_P2_Pct,Edge_Signal,Snapshot_Locked,Source
-2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Maddison Inglis,Aliaksandra Sasnovich,0.5,0.5,Maddison Inglis,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
-2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Kristina Liutova,Lizette Cabrera,0.5,0.5,Kristina Liutova,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
-2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Irina-Camelia Begu-Crivoi,Anastasia Zakharova,0.5,0.5,Irina-Camelia Begu-Crivoi,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
-2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Kayla Day,Jodie Burrage,0.5,0.5,Kayla Day,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
-2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Rebecca Sramkova,Polina Kudermetova,0.5,0.5,Rebecca Sramkova,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
-2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Lucia Bronzetti,Kokkinakis T.,0.502232,0.414221,Lucia Bronzetti,False,0.088012,60.0,0,0,,,,,,,,,,False,espn_atp
-2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Noma Noha Akugue,Anastasiia Sobolieva,0.5,0.5,Noma Noha Akugue,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
-2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Olivia Gadecki,Oleksandra Oliynykova,0.5,0.5,Olivia Gadecki,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
-2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Storm Hunter,Zhang Shuai,0.5,0.5,Storm Hunter,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
-2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Elizara Yaneva,Mia Wan,0.5,0.5,Elizara Yaneva,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
-2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Katarzyna Kawa,Jil Teichmann,0.5,0.5,Katarzyna Kawa,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
-2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Teodora Kostovic,Maria Timofeeva,0.5,0.5,Teodora Kostovic,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,Completed,Maddison Inglis,Aliaksandra Sasnovich,0.5,0.5,Maddison Inglis,False,0.0,0.0,0,0,,,,,,,,,,True,espn_atp
+2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,Completed,Kristina Liutova,Lizette Cabrera,0.5,0.5,Kristina Liutova,False,0.0,0.0,0,0,,,,,,,,,,True,espn_atp
+2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,Completed,Kayla Day,Jodie Burrage,0.5,0.5,Kayla Day,False,0.0,0.0,0,0,,,,,,,,,,True,espn_atp
+2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,Completed,Irina-Camelia Begu-Crivoi,Anastasia Zakharova,0.5,0.5,Irina-Camelia Begu-Crivoi,False,0.0,0.0,0,0,,,,,,,,,,True,espn_atp
+2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,Completed,Olivia Gadecki,Oleksandra Oliynykova,0.5,0.5,Olivia Gadecki,False,0.0,0.0,0,0,,,,,,,,,,True,espn_atp
+2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,Completed,Rebecca Sramkova,Polina Kudermetova,0.5,0.5,Rebecca Sramkova,False,0.0,0.0,0,0,,,,,,,,,,True,espn_atp
+2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,Completed,Noma Noha Akugue,Anastasiia Sobolieva,0.5,0.5,Noma Noha Akugue,False,0.0,0.0,0,0,,,,,,,,,,True,espn_atp
+2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,Completed,Storm Hunter,Zhang Shuai,0.5,0.5,Storm Hunter,False,0.0,0.0,0,0,,,,,,,,,,True,espn_atp
+2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,Completed,Lucia Bronzetti,Kokkinakis T.,0.502232,0.414221,Lucia Bronzetti,False,0.088012,60.0,0,0,,,,,,,,,,True,espn_atp
+2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,Completed,Elizara Yaneva,Mia Wan,0.5,0.5,Elizara Yaneva,False,0.0,0.0,0,0,,,,,,,,,,True,espn_atp
+2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,Completed,Teodora Kostovic,Maria Timofeeva,0.5,0.5,Teodora Kostovic,False,0.0,0.0,0,0,,,,,,,,,,True,espn_atp
+2027-01-01,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,Completed,Katarzyna Kawa,Jil Teichmann,0.5,0.5,Katarzyna Kawa,False,0.0,0.0,0,0,,,,,,,,,,True,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying Final,LineupsConfirmed,Noma Noha Akugue,Olivia Gadecki,0.5,0.5,Noma Noha Akugue,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying Final,LineupsConfirmed,Lizette Cabrera,Aliaksandra Sasnovich,0.5,0.5,Lizette Cabrera,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying Final,LineupsConfirmed,Lucia Bronzetti,Rebecca Sramkova,0.5,0.5,Lucia Bronzetti,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying Final,LineupsConfirmed,Kayla Day,Irina-Camelia Begu-Crivoi,0.5,0.5,Kayla Day,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying Final,LineupsConfirmed,Jil Teichmann,Maria Timofeeva,0.5,0.5,Jil Teichmann,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying Final,LineupsConfirmed,Elizara Yaneva,Zhang Shuai,0.5,0.5,Elizara Yaneva,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-03,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Kimberly Birrell,Krueger M.,0.365185,0.348304,Krueger M.,False,0.016881,341.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-03,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Magdalena Frech,Nikola Bartunkova,0.5,0.5,Magdalena Frech,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-03,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Daria Kasatkina,Kamilla Rakhimova,0.5,0.5,Daria Kasatkina,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-03,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Elena-Gabriela Ruse,Alycia Parks,0.5,0.5,Elena-Gabriela Ruse,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-03,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Cristina Bucsa,Jones G.,0.519649,0.824171,Cristina Bucsa,True,0.304522,127.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Zeynep Sonmez,Peyton Stearns,0.5,0.5,Zeynep Sonmez,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Katie Boulter,Tatjana Maria,0.5,0.5,Katie Boulter,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Liudmila Samsonova,Ann Li,0.5,0.5,Liudmila Samsonova,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Anhelina Kalinina,Jasmine Paolini,0.5,0.5,Anhelina Kalinina,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Sara Bejlek,Ekaterina Alexandrova,0.5,0.5,Sara Bejlek,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Travaglia S.,Samuel T.,0.442297,0.482641,Samuel T.,False,0.040344,54.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Purcell M.,Trungelliti M.,0.445028,0.405614,Trungelliti M.,False,0.039413,7.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Rocha H.,Kwon S.,0.51089,0.538696,Rocha H.,False,0.027805,-35.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Muller A.,Fearnley J.,0.423257,0.458027,Fearnley J.,False,0.03477,48.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Dimitrov G.,Svajda Z.,0.601972,0.553492,Dimitrov G.,False,0.04848,42.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Bu Yunchaokete,Hewitt C.,0.520439,0.467938,Bu Yunchaokete,False,0.052501,132.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Harris L.,Sweeny D.,0.611938,0.583889,Harris L.,False,0.028049,26.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Bonzi B.,Mayo A.,0.824028,0.90014,Bonzi B.,False,0.076112,-589.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Virtanen O.,Gojo B.,0.4193,0.49472,Gojo B.,False,0.07542,-39.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Basavareddy N.,Shimabukuro S.,0.600901,0.5709,Basavareddy N.,False,0.030001,25.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Casey Hoole,Quinn E.,0.327667,0.229687,Quinn E.,False,0.097979,453.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,Brisbane International presented by ANZ,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Sekulic P.,Droguet T.,0.236803,0.202364,Droguet T.,False,0.034439,229.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Vallejo D.,Zverev A.,0.093498,0.06732,Zverev A.,False,0.026177,50.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Baez S.,Borges N.,0.38557,0.459033,Borges N.,False,0.073463,-4.0,1,0,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Popyrin A.,Fritz T.,0.163502,0.219893,Fritz T.,False,0.056392,117.0,2,1,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Medvedev D.,Shapovalov D.,0.767272,0.738052,Medvedev D.,False,0.029221,-47.0,3,2,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Buse I.,Humbert U.,0.512327,0.546231,Buse I.,False,0.033904,-6.0,1,0,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Rinderknech A.,Halys Q.,0.515357,0.521118,Rinderknech A.,False,0.005761,16.0,1,0,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Faria J.,Dedura D.,0.772475,0.791409,Faria J.,False,0.018934,-206.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Tien L.,Machac T.,0.697961,0.641279,Tien L.,False,0.056681,-53.0,0,2,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Mannarino A.,Diaz Acosta F.,0.566959,0.471093,Mannarino A.,False,0.095866,2.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,Duckworth J.,Nakashima B.,0.238616,0.314617,Nakashima B.,False,0.076001,56.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-04,Brisbane International presented by ANZ,Hard,ATP250,Round 1,LineupsConfirmed,De Minaur A.,Tirante T.A.,0.748218,0.723898,De Minaur A.,False,0.02432,-40.0,1,0,,,,,,,,,,False,espn_atp
+2027-01-01,ASB Classic,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Ekaterine Gorgodze,Mary Stoiana,0.5,0.5,Ekaterine Gorgodze,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-01,ASB Classic,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Anna Siskova,Anna-Lena Friedsam,0.5,0.5,Anna Siskova,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-01,ASB Classic,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Elyse Tse,Guiomar Maristany Zuleta De Reales,0.5,0.5,Elyse Tse,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-01,ASB Classic,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Veronika Erjavec,Elizabeth Mandlik,0.5,0.5,Veronika Erjavec,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-01,ASB Classic,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Yeonwoo Ku,Julia Grabher,0.5,0.5,Yeonwoo Ku,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-01,ASB Classic,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Mai Hontama,Irene Burillo,0.5,0.5,Mai Hontama,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,ASB Classic,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Nadia Podoroska,Robin Montgomery,0.5,0.5,Nadia Podoroska,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,ASB Classic,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Monique Barry,Oksana Selekhmeteva,0.5,0.5,Monique Barry,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,ASB Classic,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Ayla Aksu Kahraman,Caroline Dolehide,0.5,0.5,Ayla Aksu Kahraman,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,ASB Classic,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Sara Sorribes Tormo,Lisa Pigato,0.5,0.5,Sara Sorribes Tormo,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,ASB Classic,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Gabriela Knutson,Aishi Das,0.5,0.5,Gabriela Knutson,False,0.0,0.0,0,0,,,,,,,,,,False,espn_atp
+2027-01-02,ASB Classic,Hard,ATP250,Qualifying 1st Round,LineupsConfirmed,Tarango J.,Justina Mikulskyte,0.415732,0.06123,Justina Mikulskyte,True,0.354503,-58.0,0,0,,,,,,,,,,False,espn_atp
